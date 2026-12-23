@@ -1,8 +1,6 @@
 # Security Policy
 
-The Musette MCP server is stateless and public by design: it holds no user accounts, stores no
-personal data, and processes no payments. The order link it returns carries only product ids and
-quantities; real prices are resolved server-side and re-validated at checkout on musette.cc.
+This repository describes an earlier experiment. It contains no application code and no personal data.
 
 ## Reporting a vulnerability
 
